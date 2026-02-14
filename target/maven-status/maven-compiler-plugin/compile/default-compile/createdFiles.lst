@@ -1,0 +1,7 @@
+pageObjects/LandingPage.class
+pageObjects/CheckOutPage.class
+pageObjects/CartPage.class
+abstractComponent/abstractComponent.class
+pageObjects/OrderPage.class
+pageObjects/confirmationPage.class
+pageObjects/productCatalog.class
